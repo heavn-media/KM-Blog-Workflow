@@ -1,0 +1,20 @@
+{
+  "name": "kicks-machine-blog-workflow",
+  "version": "3.0.0",
+  "description": "Automated SEO blog workflow for Kicks Machine — one command, one blog.",
+  "type": "module",
+  "scripts": {
+    "blog": "node create-blog.js",
+    "blog:topic": "node create-blog.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "chalk": "^5.3.0",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
